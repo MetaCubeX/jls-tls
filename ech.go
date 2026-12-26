@@ -10,8 +10,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/metacubex/cryptobyte"
 	"github.com/metacubex/hpke"
-	"golang.org/x/crypto/cryptobyte"
 )
 
 type echCipher struct {

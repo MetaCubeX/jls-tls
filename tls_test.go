@@ -29,7 +29,7 @@ import (
 	"testing"
 	"time"
 
-	"golang.org/x/crypto/cryptobyte"
+	"github.com/metacubex/cryptobyte"
 )
 
 var rsaCertPEM = `-----BEGIN CERTIFICATE-----
